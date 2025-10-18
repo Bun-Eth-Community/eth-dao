@@ -1,0 +1,59 @@
+{
+  "name": "create-bun-eth",
+  "version": "0.4.0",
+  "description": "Scaffold a Bun-first Ethereum project - Full-Stack dApp or Backend-Only API",
+  "bin": {
+    "create-bun-eth": "./src/index.ts"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build needed for Bun'",
+    "test": "bun test",
+    "prepublishOnly": "echo 'Publishing create-bun-eth'"
+  },
+  "keywords": [
+    "ethereum",
+    "bun",
+    "scaffold",
+    "web3",
+    "cli",
+    "foundry",
+    "forge",
+    "elysia",
+    "solidity",
+    "smart-contracts",
+    "dapp",
+    "create",
+    "nextjs",
+    "rainbowkit",
+    "wagmi",
+    "viem",
+    "burner-wallet",
+    "full-stack",
+    "backend-only"
+  ],
+  "author": "Bun-Eth Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bun-Eth-Community/bun-eth.git",
+    "directory": "packages/create-bun-eth"
+  },
+  "homepage": "https://github.com/Bun-Eth-Community/bun-eth#readme",
+  "bugs": {
+    "url": "https://github.com/Bun-Eth-Community/bun-eth/issues"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "degit": "^2.8.4"
+  }
+}
